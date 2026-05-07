@@ -1,0 +1,5 @@
+requirements.txt를 복사해서 cursor에 가서 뉴파일을 클릭한다음 
+
+이것을 fastapi 초기화 상태로 커서가 기억하도록 하는 md 파일을 다운 받을 수 있도록 작성해줘.
+
+python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000 --app-dir "C:\Users\hi\Documents\cloud.pmhllll12\apps"
